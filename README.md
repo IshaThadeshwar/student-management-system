@@ -1,4 +1,4 @@
-# Student Management System
+# Student Management System Project
 
 This project is created for the Unit 1 Git Assignment.
 
